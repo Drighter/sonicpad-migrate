@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sonicpad-migrate"
+version = "1.2.1"
+description = "Backup and migrate Creality Sonic Pad (stock Tina Linux/OpenWrt) settings to SonicPad-Debian (mainline Klipper/Moonraker)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "SonicPad Migration Contributors" }
+]
+keywords = ["klipper", "moonraker", "sonic-pad", "creality", "debian", "3d-printing", "migration"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.scripts]
+sonicpad-migrate = "sonicpad_migrate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
