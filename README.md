@@ -133,6 +133,8 @@ sonicpad-migrate --help
 
 ## Documentation
 
+- [Complete End-to-End Setup & Hotfix Guide](docs/setup-guide.md) *(recommended walkthrough)*
+- [Update & Hotfix Scripts Index](scripts/README.md)
 - [Living Developer Roadmap](ROADMAP.md)
 - [Architecture & System Design](docs/architecture.md)
 - [CLI & API Specification](docs/api.md)

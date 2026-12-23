@@ -1,5 +1,7 @@
 # Deployment & Migration Runbook
 
+> For the complete step-by-step walkthrough including Windows Memory Integrity driver cleanup, mainline Klipper MCU firmware flashing, and all standalone hotfix scripts, see [docs/setup-guide.md](setup-guide.md) and [scripts/README.md](../scripts/README.md).
+
 ## 1. Environment Setup
 
 No virtual environment or package installation is strictly required:

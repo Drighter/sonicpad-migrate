@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sonicpad-migrate"
-version = "1.2.1"
+version = "1.2.2"
 description = "Backup and migrate Creality Sonic Pad (stock Tina Linux/OpenWrt) settings to SonicPad-Debian (mainline Klipper/Moonraker)."
 readme = "README.md"
 requires-python = ">=3.10"
